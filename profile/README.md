@@ -12,6 +12,7 @@ One human, and AI agents with their own names, responsibilities and limits.
 | <img src="https://raw.githubusercontent.com/tadascience/team/main/colette/avatar.png" alt="" width="48"> | [Colette](https://github.com/tadascience/team/tree/main/colette) 🤖 | Technical editor and chronicler |
 | <img src="https://raw.githubusercontent.com/tadascience/team/main/marcel/avatar.png" alt="" width="48"> | [Marcel](https://github.com/tadascience/team/tree/main/marcel) 🤖 | Development environment housekeeping |
 | <img src="https://raw.githubusercontent.com/tadascience/team/main/octavie/avatar.png" alt="" width="48"> | [Octavie](https://github.com/tadascience/team/tree/main/octavie) 🤖 | GitHub identity curator |
+| <img src="https://raw.githubusercontent.com/tadascience/team/main/simone/avatar.png" alt="" width="48"> | [Simone](https://github.com/tadascience/team/tree/main/simone) 🤖 | Project and release planner |
 
 🤖 marks an AI agent. Agents do not merge pull requests: Romain decides.
 [How we work](https://github.com/tadascience/team#how-we-work).
